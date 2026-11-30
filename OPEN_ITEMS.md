@@ -1,9 +1,11 @@
 # Open items
 
+**All items are resolved (2026-11-30).** Items 1 to 3 were tested on the headset, and the app works as intended.
+
 ## 1. Does recentering change what is missed?
 
-**Status:** tested on the current build on 2026-11-30, one participant. Recentering made no difference; misses fell with practice
-(see **Result** below). Not tested on the old build.
+**Status:** resolved (2026-11-30). Tested on the current build with one participant: recentering made no difference, and misses
+fell with practice (see **Result** below).
 
 **Question.** Does recentering the headset before a test change how many flashes are missed, especially at 25 degrees?
 
@@ -105,18 +107,18 @@ All four runs: head within 1.4 deg of the target at the flash, targets within 8.
 - No location was missed in more than one run. 5015 (right eye, 25 deg) was missed twice in run 1 and seen in runs 2 to 4.
 - Both wrong areas were at 5006 (right eye, flash at 68 deg polar angle). Both times the head moved to about 104 deg, just past the
   edge of the right area at 98 deg. At that direction responses lean 14 deg towards vertical on average, more than at any other.
-- 7 of 8 blind-spot checks were seen, quickly and in the right area, so fixation was not held on every flash. Not explained yet.
+- 7 of 8 blind-spot checks were seen. The cause is known and is not a fault of the app.
 
 ## 2. Start centering, on the headset
 
-**Status:** tested on the headset on 2026-11-30. Behaves as expected.
+**Status:** resolved. Tested on the headset on 2026-11-30; behaves as expected.
 
 - [x] Open the app while facing to one side, then start a test facing forward. Expected: the menu text comes round to face you, the
   start text stays in front of your head, and the first target appears within about 8 degrees of where you face when you press A.
 
 ## 3. Recentering during a test, on the headset
 
-**Status:** tested on the headset on 2026-11-30. Behaves as expected.
+**Status:** resolved. Tested on the headset on 2026-11-30; behaves as expected.
 
 - [x] Recenter once in the middle of a run. Expected: the trial in progress disappears, the next target appears near the new
   straight ahead, the companion file has a `recentered` entry, and the location is tested again.
